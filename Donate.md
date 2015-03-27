@@ -8,6 +8,10 @@
 
 支付宝收款账户：曾毅 studyzy@163.com
 
+**通过支付宝钱包扫描捐赠**
+
+![](https://raw.githubusercontent.com/studyzy/imewlconverter/master/Images/alipayQR.jpg)
+
 **通过 PayPal 捐赠**
 
 PayPal 账户： studyzy@gmail.com
