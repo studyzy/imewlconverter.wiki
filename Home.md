@@ -1,1 +1,74 @@
-Welcome to the imewlconverter wiki!
+
+##简介
+深蓝词库转换是一款开源免费输入法词库转换工具，实现了各平台各种输入法的用户词库、网络词库（细胞词库、分类词库）之间的相互转换，用户不用再担心换输入法时积累的词库无法转移到新输入法了。
+##支持的输入法
+最新的2.0版已经支持的输入法有：
+
+### PC端：
+
+* [搜狗拼音（文本词库、7.1版Bin格式备份词库和scel格式细胞词库）](Sougou_Pinyin)
+
+* [QQ拼音（拼音文本词库、英文文本词库和qpyd格式分类词库）](QQ_Pinyin_Win)
+
+* [百度PC拼音（文本词库、bdict格式）](Baidu_PC)
+
+* [谷歌拼音](Google_Pinyin)
+
+* [微软拼音](Ms_Pinyin)
+
+* [拼音加加](Pinyin_Jiajia)
+
+* [微软英库拼音](Engkoo)
+
+* [紫光拼音（文本词库和uwl格式分类词库）](Ziguang_Pinyin)
+
+* [新浪拼音](Sina_Pinyin)
+
+* [QQ五笔](QQ_Wubi)
+
+* [搜狗五笔](Sougou_Wubi)
+
+* [小鸭五笔](Xiaoya_Wubi)
+
+* [极点五笔](Jidian)
+
+* [极点郑码](Jidian)
+
+*[Xiaoxiao 小小输入法（拼音、五笔、郑码、二笔）]
+
+*[FIT FIT输入法(Mac)]
+
+*[Rime Rime输入法(Linux中州韻、Windows小狼毫、Mac OS鼠鬚管)]
+
+*[Cangjie 仓颉平台]
+
+*[Yahoo 雅虎奇摩输入法]
+
+*[Lingoes_Ld2 灵格斯（ld2）]
+
+*[SelfDefine 自定义格式]
+
+### 手机端：
+
+*[QQ_Shouji QQ手机拼音]
+
+*[Baidu_Shouji 百度手机拼音（拼音文本词库、英文文本词库和bcd格式）]
+
+*[iFly 讯飞语音]
+
+==支持的输入法编码==
+
+除了拼音外还包括：
+
+*五笔（86版和98版）
+
+*郑码
+
+*仓颉（第五版）
+
+*注音
+
+*二笔（青松二笔）
+
+==截图==
+![](images/shenlan2.0.png)
