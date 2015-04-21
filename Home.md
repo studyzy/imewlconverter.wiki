@@ -34,41 +34,41 @@
 
 * [极点郑码](Jidian)
 
-*[Xiaoxiao 小小输入法（拼音、五笔、郑码、二笔）]
+* [小小输入法（拼音、五笔、郑码、二笔）](Xiaoxiao)
 
-*[FIT FIT输入法(Mac)]
+* [FIT输入法(Mac)](FIT)
 
-*[Rime Rime输入法(Linux中州韻、Windows小狼毫、Mac OS鼠鬚管)]
+* [Rime输入法(Linux中州韻、Windows小狼毫、Mac OS鼠鬚管)](Rime)
 
-*[Cangjie 仓颉平台]
+* [仓颉平台](Cangjie)
 
-*[Yahoo 雅虎奇摩输入法]
+* [雅虎奇摩输入法](Yahoo)
 
-*[Lingoes_Ld2 灵格斯（ld2）]
+* [灵格斯（ld2）](Lingoes_Ld2)
 
-*[SelfDefine 自定义格式]
+* [自定义格式](SelfDefine)
 
 ### 手机端：
 
-*[QQ_Shouji QQ手机拼音]
+* [QQ手机拼音](QQ_Shouji)
 
-*[Baidu_Shouji 百度手机拼音（拼音文本词库、英文文本词库和bcd格式）]
+* [百度手机拼音（拼音文本词库、英文文本词库和bcd格式）](Baidu_Shouji)
 
-*[iFly 讯飞语音]
+* [讯飞语音](iFly)
 
-==支持的输入法编码==
+###支持的输入法编码
 
 除了拼音外还包括：
 
-*五笔（86版和98版）
+* 五笔（86版和98版）
 
-*郑码
+* 郑码
 
-*仓颉（第五版）
+* 仓颉（第五版）
 
-*注音
+* 注音
 
-*二笔（青松二笔）
+* 二笔（青松二笔）
 
-==截图==
+###截图
 ![](images/shenlan2.0.png)
