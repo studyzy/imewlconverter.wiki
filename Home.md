@@ -71,4 +71,4 @@
 * 二笔（青松二笔）
 
 ##截图
-![](images/shenlan2.0.png)
+![](wiki/images/shenlan2.0.png)
