@@ -10,4 +10,4 @@
 ![](images/alipay_donate.png)
 
 **通过微信捐赠**
-![](images/wechat_donate.png)
+![](images/wechat_donate.jpg)
