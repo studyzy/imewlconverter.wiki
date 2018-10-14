@@ -7,7 +7,7 @@
 **通过支付宝捐赠**
 
 支付宝收款账户：曾毅 studyzy@163.com
-![](wiki/images/alipay_donate.png)
+![](images/alipay_donate.png)
 
 **通过微信捐赠**
-![](wiki/images/wechat_donate.png)
+![](images/wechat_donate.png)
