@@ -6,7 +6,7 @@
 
 ### PC端：
 
-* [搜狗拼音（文本词库、7.1版Bin格式备份词库和scel格式细胞词库）](Sougou_Pinyin)
+* [搜狗拼音（文本词库、Bin格式备份词库和scel格式细胞词库）](Sougou_Pinyin)
 
 * [QQ拼音（拼音文本词库、英文文本词库和qpyd格式分类词库）](QQ_Pinyin_Win)
 
@@ -70,5 +70,5 @@
 
 * 二笔（青松二笔）
 
-##截图
+## 截图
 ![](wiki/images/shenlan2.0.png)

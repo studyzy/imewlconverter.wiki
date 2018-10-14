@@ -7,22 +7,7 @@
 **通过支付宝捐赠**
 
 支付宝收款账户：曾毅 studyzy@163.com
+![](wiki/images/alipay_donate.png)
 
-**通过支付宝钱包扫描捐赠**
-
-![](https://raw.githubusercontent.com/studyzy/imewlconverter/master/Images/alipayQR.jpg)
-
-**通过 PayPal 捐赠**
-
-PayPal 账户： studyzy@gmail.com
-<form action="https://www.paypal.com/cgi-bin/webscr" method="post">
-<input type="hidden" name="cmd" value="_donations">
-<input type="hidden" name="business" value="studyzy@gmail.com">
-<input type="hidden" name="lc" value="US">
-<input type="hidden" name="item_name" value="IME Words Library Converter Developer">
-<input type="hidden" name="no_note" value="0">
-<input type="hidden" name="currency_code" value="USD">
-<input type="hidden" name="bn" value="PP-DonationsBF:btn_donate_LG.gif:NonHostedGuest">
-<input type="image" src="https://www.paypalobjects.com/zh_XC/i/btn/btn_donate_LG.gif" border="0" name="submit" alt="PayPal">
-<img alt="" border="0" src="https://www.paypalobjects.com/zh_XC/i/scr/pixel.gif" width="1" height="1">
-</form>
+**通过微信捐赠**
+![](wiki/images/wechat_donate.png)
