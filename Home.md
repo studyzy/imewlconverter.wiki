@@ -2,7 +2,8 @@
 ## 简介
 深蓝词库转换是一款开源免费输入法词库转换工具，实现了各平台各种输入法的用户词库、网络词库（细胞词库、分类词库）之间的相互转换，用户不用再担心换输入法时积累的词库无法转移到新输入法了。
 ## 支持的输入法
-最新的2.4版已经支持的输入法有：
+最新的版本是[![version](https://img.shields.io/github/tag/studyzy/imewlconverter.svg)](https://github.com/studyzy/imewlconverter/releases/latest)
+已经支持的输入法有：
 
 ### PC端：
 
