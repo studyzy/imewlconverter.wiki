@@ -19,7 +19,11 @@
 
 * [拼音加加](Pinyin_Jiajia)
 
-* [微软英库拼音](Engkoo)
+* [微软必应Bing输入法](Engkoo)
+
+* [Win10微软拼音](Win10Ms_Pinyin)
+
+* [Win10微软五笔](Win10Ms_Wubi)
 
 * [紫光拼音（文本词库和uwl格式分类词库）](Ziguang_Pinyin)
 
@@ -72,4 +76,7 @@
 * 二笔（青松二笔）
 
 ## 截图
-![](wiki/images/shenlan2.0.png)
+![](images/shenlan2.0.png)
+
+## 命令行
+除了Windows窗体外，也支持在Linux和macOS下使用命令行运行深蓝词库转换，具体操作可[参考这里](CommandLine)。
