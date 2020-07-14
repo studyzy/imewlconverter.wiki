@@ -54,7 +54,7 @@
 * [自定义格式](SelfDefine)
 
 ### 手机端：
-
+* [GBoard](GBoard)
 * [QQ手机拼音](QQ_Shouji)
 
 * [百度手机拼音（拼音文本词库、英文文本词库和bcd格式）](Baidu_Shouji)
