@@ -25,9 +25,13 @@
 
 * [Win10微软五笔](Win10Ms_Wubi)
 
-* [紫光拼音（文本词库和uwl格式分类词库）](Ziguang_Pinyin)
+* [紫光华宇拼音（文本词库和uwl格式分类词库）](Ziguang_Pinyin)
 
 * [新浪拼音](Sina_Pinyin)
+
+* [MacOS自带输入法](MacPList)
+
+* [libpinyin](libpinyin)
 
 * [QQ五笔](QQ_Wubi)
 
@@ -45,20 +49,22 @@
 
 * [Rime输入法(Linux中州韻、Windows小狼毫、Mac OS鼠鬚管)](Rime)
 
+* [超音输入法](Chaoyin)
+
 * [仓颉平台](Cangjie)
 
 * [雅虎奇摩输入法](Yahoo)
 
 * [灵格斯（ld2）](Lingoes_Ld2)
 
+* [Emoji😁](Emoji)
+
 * [自定义格式](SelfDefine)
 
 ### 手机端：
 * [GBoard](GBoard)
 * [QQ手机拼音](QQ_Shouji)
-
 * [百度手机拼音（拼音文本词库、英文文本词库和bcd格式）](Baidu_Shouji)
-
 * [讯飞语音](iFly)
 
 ## 支持的输入法编码
