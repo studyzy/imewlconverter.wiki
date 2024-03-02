@@ -1,3 +1,5 @@
+# ⚠目前新版的百度输入法对导出的词库做了混淆，本软件暂不支持转换，参[#204](https://github.com/studyzy/imewlconverter/issues/204)。
+
 # 介绍百度PC输入法的词库导入导出
 
 ## 介绍
