@@ -1,4 +1,4 @@
-百度输入法更新之后，对导出的词库做了混淆加密，本软件无法转换。若想了解百度输入法词库编码的算法，请参看这个Issue：[#204](https://github.com/studyzy/imewlconverter/issues/204)。本软件未来**可能**会加入对新版本 百度输入法的支持，如果您可以协助我们构建，将感激不尽！
+百度输入法更新之后，对导出的词库做了混淆加密，若想了解百度输入法词库编码的算法，请参看这个Issue：[#204](https://github.com/studyzy/imewlconverter/issues/204)。本软件**已经**加入对新版本百度输入法的支持。
 
 注意：百度电脑输入法和[百度手机输入法](https://github.com/studyzy/imewlconverter/wiki/Baidu_Shouji)是两个不同的产品，词库不能同步。
 
