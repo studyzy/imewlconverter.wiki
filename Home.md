@@ -63,6 +63,7 @@
 
 ### 手机端：
 * [GBoard](GBoard)
+* [GBoard user_dict_3_3](GBoard_Binary)
 * [QQ手机拼音](QQ_Shouji)
 * [百度手机拼音（拼音文本词库、英文文本词库和bcd格式）](Baidu_Shouji)
 * [讯飞语音](iFly)
